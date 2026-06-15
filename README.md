@@ -183,10 +183,7 @@ Copy `.env.example` to `.env` and configure:
 | `AI_PROVIDER` | ✅ | `google` / `openai` / `ollama` / `auto` |
 | `GOOGLE_API_KEY` | ⚡ | Required if using Google Gemini |
 | `OPENAI_API_KEYS` | ⚡ | Required if using OpenAI |
-| `ACCESS_TOKEN_EXPIRE_MINUTES` | ❌ | JWT expiry (default: 30) |
-| `FAIL_ON_DB_UNAVAILABLE` | ❌ | Crash on DB failure (default: 0) |
-| `NUCLEI_MAX_TARGETS` | ❌ | Max scan targets (default: 100) |
-| `SMTP_HOST` / `SMTP_USER` | ❌ | Email notification settings |
+
 
 See [`.env.example`](./.env.example) for the full list.
 
@@ -252,19 +249,6 @@ The platform supports multiple AI backends. Set `AI_PROVIDER` in your `.env`:
 | **HuggingFace** | `HF_TOKEN` | Via Novita or similar |
 | **auto** | — | Auto-detects from available keys |
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "feat: add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
----
 
 
 
